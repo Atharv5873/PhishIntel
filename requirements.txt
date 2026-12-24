@@ -17,7 +17,7 @@ googleapis-common-protos==1.70.0
 grpcio==1.73.1
 grpcio-status==1.71.2
 h11==0.16.0
-httplib2==0.22.0
+httplib2==0.32.0
 idna==3.10
 motor==3.7.1
 proto-plus==1.26.1
